@@ -2,8 +2,15 @@
 #### Adding Video
 Add a video to HTML body.
 ```html
-<video class="video-js video" controls preload="auto" width="640" height="264" data-setup="{}">
-  <source src="http://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8"
+<video
+  class="video-js"
+  preload="auto"
+  width="640"
+  height="264"
+  controls
+  data-setup="{}">
+  <source
+    src="http://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8"
     type="application/x-mpegURL" />
 </video>
 ```
