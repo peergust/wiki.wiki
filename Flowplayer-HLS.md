@@ -15,7 +15,7 @@ Scripts files should be added right before the closing _body_ tag.
 ##### hls.js
 Flowplayer relies on hls.js. Please be sure that you're using the latest version of hls.js.
 ```html
-<!-- flowplayer -->
+<!-- hls.js -->
 <script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
 ```
 
