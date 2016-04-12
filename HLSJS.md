@@ -51,3 +51,57 @@ _GustLoader_ comes within _plugins/hls.js_
 
 #### Conclusion
 All set. You should be seeing the video playing via PeerGust infrastructure.
+
+## Sample Configuration
+```html
+
+<!doctype html>
+<html>
+  <head>
+    <title>HLSJS VOD</title>
+    <style>
+      .title {
+        font-family: sans-serif;
+      }
+      .video {
+        width: 540px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3 class="title">HLSJS VOD</h3>
+
+    <main>
+      <video id="video" class="video" controls></video>
+    </main>
+
+    <!-- HLSJS latest version -->
+    <script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+
+    <!-- GustJS & GustJS HLSJS Plugin -->
+    <!-- NOTE: replace the keys with your own -->
+    <script src="//core.peergust.com/gust.js?key=YOUR_KEY"></script>
+    <script src="//core.peergust.com/plugins/hls.js?key=YOUR_KEY"></script>
+    <script>
+      // initialize GustJS with or without options.
+      var options = {
+        loadImages: false, // default false
+        waitReady: true, // default true
+      }
+      Gust(options);
+
+      // initialize HLSJS player with GustLoader and play the video.
+      var video = document.getElementById("video");
+      var player = new Hls({
+        loader: GustLoader, // assign GustLoader here.
+        autoLevelCapping: true,
+      });
+      player.loadSource("http://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8");
+      player.attachMedia(video);
+      player.on(Hls.Events.MANIFEST_PARSED, function(){
+        video.play();
+      });
+    </script>
+  </body>
+</html>
+```
