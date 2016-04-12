@@ -37,6 +37,7 @@ You should add the key you get from PeerGust panel to script url as _key_ query 
 ```
 
 #### Initialize Gust
+Also see details of [Gust Object](https://github.com/peergust/wiki/wiki/Gust-Object)
 ```html
 <script>
   Gust();
