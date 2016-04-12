@@ -76,3 +76,67 @@ player.play();
 
 #### Conclusion
 All set. You should be seeing the video playing via PeerGust infrastructure.
+
+## Sample Configuration
+```html
+<!doctype html>
+<html>
+  <head>
+    <title>Flowplayer HLS VOD</title>
+    <link href="//samples.core.peergust.com/assets/flowplayer/dist/skin/minimalist.css" rel="stylesheet">
+    <style>
+      .title {
+        font-family: sans-serif;
+      }
+      .video {
+        width: 540px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3 class="title">Flowplayer HLS VOD</h3>
+
+    <main>
+      <div id="video" class="video"></div>
+    </main>
+
+    <!-- HLSJS latest version -->
+    <script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+
+    <!-- Flowplayer latest version & Flowplayer HLS latest version -->
+    <script src="//samples.core.peergust.com/assets/flowplayer/dist/flowplayer.min.js"></script>
+    <script src="//samples.core.peergust.com/assets/flowplayer-hlsjs/flowplayer.hlsjs.js"></script>
+
+    <!-- GustJS & GustJS HLSJS Plugin -->
+    <!-- NOTE: replace the keys with your own -->
+    <script src="//core.peergust.com/gust.js?key=YOUR_KEY"></script>
+    <script src="//core.peergust.com/plugins/hls.js?key=YOUR_KEY"></script>
+    <script>
+      // initialize GustJS with or without options.
+      var options = {
+        loadImages: false, // default false
+        waitReady: true, // default true
+      }
+      Gust(options);
+
+      // assign GustLoader to Flowplayer.
+      flowplayer.conf.hlsjs = {
+        loader: GustLoader,
+      };
+
+      // initialize Flowplayer and play the video.
+      var player = flowplayer("#video", {
+        volume: 0,
+        autoplay: true,
+        clip: {
+          sources: [{
+            type: 'application/x-mpegurl',
+            src: 'http://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8',
+          }]
+        }
+      });
+      player.play();
+    </script>
+  </body>
+</html>
+```
