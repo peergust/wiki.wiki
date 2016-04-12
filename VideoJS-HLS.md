@@ -2,7 +2,7 @@
 #### Adding Styles
 Add video.js css file to your _head_.
 ```html
-<link href="//samples.core.peergust.com/assets/flowplayer/dist/skin/minimalist.css" rel="stylesheet" />
+<link href="//samples.core.peergust.com/assets/video.js/dist/video-js.min.css" rel="stylesheet" />
 ```
 #### Adding Video
 Add a HLS playlist to HTML body.
