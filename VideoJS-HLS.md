@@ -18,6 +18,7 @@ Add a HLS playlist to HTML body.
 #### Adding Scripts
 Scripts files should be added right before the closing _body_ tag.
 ##### video.js
+Please be sure that you're using the latest version of video.js and videojs-contrib-hls.
 ```html
 <!-- video.js -->
 <script src="//samples.core.peergust.com/assets/video.js/dist/video.min.js"></script>
