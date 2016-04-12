@@ -7,3 +7,5 @@ At PeerGust we believe we can do it for the better.
 - [Gust Object](https://github.com/peergust/wiki/wiki/Gust-Object)
 - Player Integrations
   - [video.js](https://github.com/peergust/wiki/wiki/VideoJS-HLS)
+  - [hls.js](https://github.com/peergust/wiki/wiki/HLSJS)
+  - [flowplayer](https://github.com/peergust/wiki/wiki/Flowplayer-HLS)
