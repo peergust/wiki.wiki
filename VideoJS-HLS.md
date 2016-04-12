@@ -1,6 +1,6 @@
 ## Integration
 #### Adding Video
-Add a video to HTML body.
+Add a HLS playlist to HTML body.
 ```html
 <video
   class="video-js"
