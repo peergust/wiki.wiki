@@ -11,7 +11,7 @@ Add a video _div_ to HTML body.
 ```
 
 #### Adding Scripts
-Scripts files should be added right before the closing _body_ tag.
+Scripts files should be added right before the closing _body_ tag
 ##### hls.js
 Flowplayer relies on hls.js. Please be sure that you're using the latest version of hls.js.
 ```html
