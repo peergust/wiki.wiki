@@ -1,0 +1,2 @@
+## Integration
+Gust object has a method called `Request` which comforts XMLHTTPRequest interface as a replacement to it. All you need to do is using Request instead XMLHTTPRequest on your data fetching requests. After this quick change on your video player everything will be same as before but you'll be using PeerGust infrastructure.
