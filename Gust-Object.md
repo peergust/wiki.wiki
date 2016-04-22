@@ -7,6 +7,10 @@ Wait Gust to get ready before fetching any data. It'll fallback to actual resour
 ##### loadImages (defaut: false)
 Gust also will load images on page even on SPAs if enabled.
 
+### Methods
+##### Request (XMLHTTPRequest compatible)
+[See](https://github.com/peergust/wiki/wiki/Custom-Player) how to craft your own Gust.js plugin for any player.
+
 ## Example Usage
 ```ts
 var options = {
