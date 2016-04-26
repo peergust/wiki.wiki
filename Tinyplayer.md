@@ -4,7 +4,7 @@ Tinyplayer is an HTML5 video player with XHR & Media Source Extension capabiliti
 ### Tinyplayer(video: HTMLVideoElement, options?: Options)
 #### Options
 ##### beforeRequest: function(options: XhrOptions): XhrOptions
-See fields of [XhrOptions](https://github.com/Raynos/xhr#options).
+You can modify xhr requests by _beforeRequest_. See fields of [XhrOptions](https://github.com/Raynos/xhr#options).
 ```ts
 var video = document.getElementById("video");
 Tinyplayer(video, {
