@@ -6,7 +6,9 @@ At PeerGust we believe we can do it for the better.
 ### Table of Contents
 - [Gust Object](https://github.com/peergust/wiki/wiki/Gust-Object)
 - Player Integrations
-  - [_custom_](https://github.com/peergust/wiki/wiki/Custom-Player)
-  - [video.js](https://github.com/peergust/wiki/wiki/VideoJS-HLS)
-  - [hls.js](https://github.com/peergust/wiki/wiki/HLSJS)
-  - [flowplayer](https://github.com/peergust/wiki/wiki/Flowplayer-HLS)
+  - [_custom_](https://github.com/peergust/wiki/wiki/Custom-Player-Integration)
+  - [Tinyplayer](https://github.com/peergust/wiki/wiki/Tinyplayer-Integration)
+  - [video.js](https://github.com/peergust/wiki/wiki/VideoJS-HLS-Integration)
+  - [hls.js](https://github.com/peergust/wiki/wiki/HLSJS-Integration)
+  - [flowplayer](https://github.com/peergust/wiki/wiki/Flowplayer-HLS-Integration)
+- [Tinyplayer](https://github.com/peergust/wiki/wiki/Tinyplayer)
