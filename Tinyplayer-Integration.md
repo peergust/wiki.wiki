@@ -86,7 +86,7 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
     <!-- Tinyplayer -->
     <script src="//core.peergust.com/tinyplayer.js?key=YOUR_KEY"></script>
 
-    <!-- GustJS & GustJS VideoJS HLS Plugin -->
+    <!-- GustJS -->
     <script src="//core.peergust.com/gust.js?key=YOUR_KEY"></script>
 
     <script>
