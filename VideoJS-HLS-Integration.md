@@ -2,7 +2,7 @@
 #### Adding Styles
 Add video.js css file to your _head_.
 ```html
-<link href="//samples.core.peergust.com/assets/video.js/dist/video-js.min.css" rel="stylesheet" />
+<link href="//static.peergust.com/video.js/dist/video-js.min.css" rel="stylesheet" />
 ```
 #### Adding Video
 Add a HLS playlist to HTML body.
@@ -26,10 +26,10 @@ Scripts files should be added right before the closing _body_ tag.
 Please be sure that you're using the latest version of video.js and videojs-contrib-hls.
 ```html
 <!-- video.js -->
-<script src="//samples.core.peergust.com/assets/video.js/dist/video.min.js"></script>
+<script src="//static.peergust.com/video.js/dist/video.min.js"></script>
 
 <!-- video.js hls plugin -->
-<script src="//samples.core.peergust.com/assets/videojs-contrib-hls/dist/videojs-contrib-hls.min.js"></script>
+<script src="//static.peergust.com/videojs-contrib-hls/dist/videojs-contrib-hls.min.js"></script>
 ```
 
 ###### gust.js
@@ -59,7 +59,7 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
 <html>
   <head>
     <title>VideoJS HLS VOD</title>
-    <link href="//samples.core.peergust.com/assets/video.js/dist/video-js.min.css" rel="stylesheet">
+    <link href="//static.peergust.com/video.js/dist/video-js.min.css" rel="stylesheet">
     <style>
       .title {
         font-family: sans-serif;
@@ -85,8 +85,8 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
     </main>
 
     <!-- VideoJS latest version & VideoJS Contrib HLS latest version -->
-    <script src="//samples.core.peergust.com/assets/video.js/dist/video.min.js"></script>
-    <script src="//samples.core.peergust.com/assets/videojs-contrib-hls/dist/videojs-contrib-hls.min.js"></script>
+    <script src="//static.peergust.com/video.js/dist/video.min.js"></script>
+    <script src="//static.peergust.com/videojs-contrib-hls/dist/videojs-contrib-hls.min.js"></script>
 
     <!-- GustJS & GustJS VideoJS HLS Plugin -->
     <!-- NOTE: replace the keys with your own -->
