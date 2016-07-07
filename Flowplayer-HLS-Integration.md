@@ -2,7 +2,7 @@
 #### Adding Styles
 Add Flowplayer css file to your _head_.
 ```html
-<link href="//samples.core.peergust.com/assets/flowplayer/dist/skin/minimalist.css" rel="stylesheet" />
+<link href="//static.peergust.com/flowplayer/dist/skin/minimalist.css" rel="stylesheet" />
 ```
 #### Adding Video
 Add a video _div_ to HTML body.
@@ -16,17 +16,17 @@ Scripts files should be added right before the closing _body_ tag
 Flowplayer relies on hls.js. Please be sure that you're using the latest version of hls.js.
 ```html
 <!-- hls.js -->
-<script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+<script src="//static.peergust.com/hls.js/dist/hls.min.js"></script>
 ```
 
 ##### flowplayer
 Please be sure that you're using the latest version of flowplayer and flowplayer.hls.
 ```html
 <!-- flowplayer -->
-<script src="//samples.core.peergust.com/assets/flowplayer/dist/flowplayer.min.js"></script>
+<script src="//static.peergust.com/flowplayer/dist/flowplayer.min.js"></script>
 
 <!-- flowplayer.hls -->
-<script src="//samples.core.peergust.com/assets/flowplayer-hlsjs/flowplayer.hlsjs.js"></script>
+<script src="//static.peergust.com/flowplayer-hlsjs/flowplayer.hlsjs.js"></script>
 ```
 
 ###### gust.js
@@ -83,7 +83,7 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
 <html>
   <head>
     <title>Flowplayer HLS VOD</title>
-    <link href="//samples.core.peergust.com/assets/flowplayer/dist/skin/minimalist.css" rel="stylesheet">
+    <link href="//static.peergust.com/flowplayer/dist/skin/minimalist.css" rel="stylesheet">
     <style>
       .title {
         font-family: sans-serif;
@@ -101,11 +101,11 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
     </main>
 
     <!-- HLSJS latest version -->
-    <script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+    <script src="//static.peergust.com/hls.js/dist/hls.min.js"></script>
 
     <!-- Flowplayer latest version & Flowplayer HLS latest version -->
-    <script src="//samples.core.peergust.com/assets/flowplayer/dist/flowplayer.min.js"></script>
-    <script src="//samples.core.peergust.com/assets/flowplayer-hlsjs/flowplayer.hlsjs.js"></script>
+    <script src="//static.peergust.com/flowplayer/dist/flowplayer.min.js"></script>
+    <script src="//static.peergust.com/flowplayer-hlsjs/flowplayer.hlsjs.js"></script>
 
     <!-- GustJS & GustJS HLSJS Plugin -->
     <!-- NOTE: replace the keys with your own -->
