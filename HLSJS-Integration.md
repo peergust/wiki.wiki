@@ -11,7 +11,7 @@ Scripts files should be added right before the closing _body_ tag.
 Please be sure that you're using the latest version of hls.js.
 ```html
 <!-- hls.js -->
-<script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+<script src="//static.peergust.com/hls.js/dist/hls.min.js"></script>
 ```
 
 ###### gust.js
@@ -76,7 +76,7 @@ All set. You should be seeing the video playing via PeerGust infrastructure.
     </main>
 
     <!-- HLSJS latest version -->
-    <script src="//samples.core.peergust.com/assets/hls.js/dist/hls.min.js"></script>
+    <script src="//static.peergust.com/hls.js/dist/hls.min.js"></script>
 
     <!-- GustJS & GustJS HLSJS Plugin -->
     <!-- NOTE: replace the keys with your own -->
